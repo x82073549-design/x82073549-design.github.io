@@ -5,61 +5,81 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Research experience of Ruxin Wang at Hong Kong Baptist University, Peking University, and SUSTech.">
   <meta name="author" content="Ruxin Wang">
-  <title>Experience | Ruxin Wang</title>
+  <meta property="og:site_name" content="Ruxin Wang">
+  <meta property="og:title" content="Research Experience | Ruxin Wang">
+  <meta property="og:description" content="Research experience of Ruxin Wang at Hong Kong Baptist University, Peking University, and SUSTech.">
+  <title>Research Experience | Ruxin Wang</title>
   <link rel="icon" href="../assets/portrait.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/site.css">
-  <script src="../assets/site.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css?v=2">
+  <script src="../assets/site.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <nav class="container navigation" aria-label="Main navigation">
-      <a class="wordmark" href="../index.html" translate="no"><strong>Ruxin</strong> Wang</a>
+    <nav class="shell navigation" aria-label="Main navigation">
+      <a class="wordmark" href="../index.html" translate="no">Ruxin Wang</a>
       <button class="icon-button menu-button" type="button" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-links" hidden>☰</button>
       <div class="nav-links" id="site-links">
-        <a href="../index.html">About</a>
-        <a href="../publications/index.html">Publications</a>
-        <a href="../experience/index.html" aria-current="page">Experience</a>
-        <a href="https://ruxin-wang.netlify.app/assets/ruxin-wang-cv.pdf">CV</a>
-        <button class="icon-button" type="button" data-theme-toggle hidden>◐</button>
+        <a href="../index.html#publications">Publications</a>
+        <a href="../index.html#education">Education</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#awards">Awards</a>
       </div>
+      <button class="icon-button" type="button" data-theme-toggle hidden>◐</button>
     </nav>
     <progress class="scroll-progress" value="0" max="1" aria-hidden="true" hidden></progress>
   </header>
-  <main class="container" id="main">
-    <header><h1>Experience</h1></header>
-    <ul class="experience-list">
-      <li>
-        <div class="experience-dates">Dec 2025 – present</div>
-        <div>
-          <h3>Research Assistant · Hong Kong Baptist University</h3>
-          <p>TMLR Group · Supervisor Prof. Bo Han</p>
-          <p>Multi-agent reasoning, agent evaluation, reward design for GRPO, and on-policy distillation.</p>
-        </div>
-      </li>
-      <li>
-        <div class="experience-dates">Sep 2025 – present</div>
-        <div>
-          <h3>Research Intern · Peking University</h3>
-          <p>MLNLP Group · Supervisor Prof. Liangming Pan</p>
-          <p>Learning and inference mechanisms in large reasoning models, with an emphasis on adaptive and reliable behavior.</p>
-        </div>
-      </li>
-      <li>
-        <div class="experience-dates">Jun 2025 – Sep 2025</div>
-        <div>
-          <h3>Research Intern · SUSTech</h3>
-          <p>NCCLab · Supervisor Prof. Quanying Liu</p>
-          <p>Social simulation with language models, model steering, and analysis of conflict-based decisions with sparse autoencoders.</p>
-        </div>
-      </li>
-    </ul>
+  <main class="shell page-layout" id="main">
+    <aside class="profile" aria-labelledby="profile-title">
+      <img class="profile-image" src="../assets/portrait.png" width="319" height="447" alt="Portrait of Ruxin Wang">
+      <div>
+        <h1 id="profile-title" translate="no">Ruxin Wang</h1>
+        <p class="profile-bio">Undergraduate researcher at SUSTech. I study language model reasoning and agents.</p>
+        <p class="profile-location">Shenzhen, China</p>
+        <ul class="profile-links">
+          <li><a href="mailto:12311507@mail.sustech.edu.cn" title="12311507@mail.sustech.edu.cn">Email</a></li>
+          <li><a href="https://github.com/x82073549-design">GitHub</a></li>
+          <li><a href="https://ruxin-wang.netlify.app/assets/ruxin-wang-cv.pdf">Curriculum vitae</a></li>
+        </ul>
+      </div>
+    </aside>
+    <div class="content-column">
+      <section class="content-section" id="research" aria-labelledby="research-title">
+        <header class="section-header"><h2 id="research-title">Research Experience</h2></header>
+        <ul class="timeline">
+          <li class="timeline-row">
+            <div class="timeline-date">Dec 2025 – present</div>
+            <div>
+              <h3>Hong Kong Baptist University</h3>
+              <p class="timeline-role">Research Assistant · TMLR Group · Prof. Bo Han</p>
+              <p class="timeline-description">Multi-agent reasoning, agent evaluation, reward design for GRPO, and on-policy distillation.</p>
+            </div>
+          </li>
+          <li class="timeline-row">
+            <div class="timeline-date">Sep 2025 – present</div>
+            <div>
+              <h3>Peking University</h3>
+              <p class="timeline-role">Research Intern · MLNLP Group · Prof. Liangming Pan</p>
+              <p class="timeline-description">Learning and inference mechanisms in large reasoning models, with an emphasis on adaptive and reliable behavior.</p>
+            </div>
+          </li>
+          <li class="timeline-row">
+            <div class="timeline-date">Jun – Sep 2025</div>
+            <div>
+              <h3>Southern University of Science and Technology</h3>
+              <p class="timeline-role">Research Intern · NCCLab · Prof. Quanying Liu</p>
+              <p class="timeline-description">Social simulation with language models, model steering, and analysis of conflict-based decisions with sparse autoencoders.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
   </main>
   <footer class="site-footer">
-    <div class="container">© 2026 <span translate="no">Ruxin Wang</span>. Design inspired by <a href="https://github.com/alshedivat/al-folio">al-folio</a>.</div>
+    <div class="shell">© 2026 <span translate="no">Ruxin Wang</span></div>
   </footer>
 </body>
 </html>

@@ -8,15 +8,15 @@ try {
   const savedTheme = localStorage.getItem("ruxin-theme");
   if (themeModes.includes(savedTheme)) theme = savedTheme;
 } catch {
-  // The theme remains available for the current page if storage is disabled.
+  // The selected theme still works for the current page without storage.
 }
 
 function applyTheme() {
   if (theme === "system") delete root.dataset.theme;
   else root.dataset.theme = theme;
 
-  themeButton.textContent = themeIcons[theme];
   const label = `Color theme: ${theme}. Activate to change.`;
+  themeButton.textContent = themeIcons[theme];
   themeButton.title = label;
   themeButton.setAttribute("aria-label", label);
 }
@@ -28,7 +28,7 @@ themeButton.addEventListener("click", () => {
   try {
     localStorage.setItem("ruxin-theme", theme);
   } catch {
-    // Switching the theme still works without storage.
+    // Switching themes does not require storage.
   }
   applyTheme();
 });
@@ -46,20 +46,14 @@ function setMenuOpen(isOpen) {
 menuButton.addEventListener("click", () => {
   setMenuOpen(menuButton.getAttribute("aria-expanded") === "false");
 });
+menu.addEventListener("click", (event) => {
+  if (event.target.closest("a")) setMenuOpen(false);
+});
 document.querySelector(".navigation").addEventListener("keydown", (event) => {
   if (event.key !== "Escape" || menuButton.getAttribute("aria-expanded") !== "true") return;
   setMenuOpen(false);
   menuButton.focus();
 });
-
-for (const button of document.querySelectorAll("[data-abstract-toggle]")) {
-  const abstract = document.getElementById(button.getAttribute("aria-controls"));
-  button.hidden = false;
-  button.addEventListener("click", () => {
-    abstract.hidden = !abstract.hidden;
-    button.setAttribute("aria-expanded", String(!abstract.hidden));
-  });
-}
 
 const progress = document.querySelector(".scroll-progress");
 function updateProgress() {
