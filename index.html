@@ -3,103 +3,179 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ruxin Wang, undergraduate researcher at SUSTech working on foundation model post-training, reasoning, and agents.">
+  <meta name="description" content="Ruxin Wang, an undergraduate researcher at SUSTech studying language model reasoning, post-training, and agents.">
   <meta name="author" content="Ruxin Wang">
+  <meta property="og:site_name" content="Ruxin Wang">
+  <meta property="og:title" content="Ruxin Wang">
+  <meta property="og:description" content="Ruxin Wang, an undergraduate researcher at SUSTech studying language model reasoning, post-training, and agents.">
   <title>Ruxin Wang</title>
   <link rel="icon" href="./assets/portrait.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/site.css">
-  <script src="./assets/site.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/site.css?v=2">
+  <script src="./assets/site.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <nav class="container navigation" aria-label="Main navigation">
-      
+    <nav class="shell navigation" aria-label="Main navigation">
+      <a class="wordmark" href="./index.html" translate="no">Ruxin Wang</a>
       <button class="icon-button menu-button" type="button" data-menu-toggle aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-links" hidden>☰</button>
       <div class="nav-links" id="site-links">
-        <a href="./index.html" aria-current="page">About</a>
-        <a href="./publications/index.html">Publications</a>
-        <a href="./experience/index.html">Experience</a>
-        <a href="https://ruxin-wang.netlify.app/assets/ruxin-wang-cv.pdf">CV</a>
-        <button class="icon-button" type="button" data-theme-toggle hidden>◐</button>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#research">Research</a>
+        <a href="#awards">Awards</a>
       </div>
+      <button class="icon-button" type="button" data-theme-toggle hidden>◐</button>
     </nav>
     <progress class="scroll-progress" value="0" max="1" aria-hidden="true" hidden></progress>
   </header>
-  <main class="container" id="main">
-    <header>
-      <h1 translate="no"><strong>Ruxin</strong> Wang</h1>
-      <p class="page-description"><a href="mailto:12311507@mail.sustech.edu.cn">12311507@mail.sustech.edu.cn</a></p>
-    </header>
-    <div class="about">
-      <figure class="profile">
-        <img src="./assets/portrait.png" width="319" height="447" alt="Portrait of Ruxin Wang">
-        <figcaption>Shenzhen, China</figcaption>
-      </figure>
-      <p>Hi! I’m <span translate="no">Ruxin Wang</span>, an undergraduate researcher at the <a href="https://www.sustech.edu.cn/en/">Southern University of Science and Technology (SUSTech)</a> in Shenzhen, China.</p>
-      <p>My research focuses on <strong>foundation model post-training, language model reasoning, and agentic AI</strong>. I study how post-training and inference-time methods can help models reason, use tools, and adapt in interactive environments. I’m also interested in mechanistic interpretability, particularly how reasoning capabilities arise from a model’s internal representations and computations.</p>
-      <p>I have worked on multi-agent reasoning and model evaluation with Prof. Bo Han at Hong Kong Baptist University, and on learning and inference in large reasoning models with Prof. Liangming Pan at Peking University. See my <a href="./experience/index.html">research experience</a> for details.</p>
+  <main class="shell page-layout" id="main">
+    <aside class="profile" aria-labelledby="profile-title">
+      <img class="profile-image" src="./assets/portrait.png" width="319" height="447" alt="Portrait of Ruxin Wang">
+      <div>
+        <h1 id="profile-title" translate="no">Ruxin Wang</h1>
+        <p class="profile-bio">Undergraduate researcher at SUSTech. I study language model reasoning and agents.</p>
+        <p class="profile-location">Shenzhen, China</p>
+        <ul class="profile-links">
+          <li><a href="mailto:12311507@mail.sustech.edu.cn" title="12311507@mail.sustech.edu.cn">Email</a></li>
+          <li><a href="https://github.com/x82073549-design">GitHub</a></li>
+          <li><a href="https://ruxin-wang.netlify.app/assets/ruxin-wang-cv.pdf">Curriculum vitae</a></li>
+        </ul>
+      </div>
+    </aside>
+    <div class="content-column">
+      <section class="content-section" id="about" aria-labelledby="about-title">
+        <header class="section-header"><h2 id="about-title">About Me</h2></header>
+        <div class="about-copy">
+          <p>I’m an undergraduate researcher at the <a href="https://www.sustech.edu.cn/en/">Southern University of Science and Technology (SUSTech)</a>. I have worked with Prof. Bo Han at Hong Kong Baptist University and Prof. Liangming Pan at Peking University.</p>
+          <p>I study how foundation models learn to reason and act after pretraining, and how we can make those behaviors more reliable in interactive environments.</p>
+        </div>
+        <div class="interest-grid">
+          <article class="interest-card">
+            <h3>Post-Training &amp; Reasoning</h3>
+            <ul>
+              <li>Reinforcement learning for reasoning</li>
+              <li>On-policy distillation</li>
+              <li>Test-time scaling</li>
+            </ul>
+          </article>
+          <article class="interest-card">
+            <h3>Agents &amp; Interpretability</h3>
+            <ul>
+              <li>Tool use and multi-agent coordination</li>
+              <li>Agent evaluation</li>
+              <li>Mechanistic interpretability</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section class="content-section" id="publications" aria-labelledby="publications-title">
+        <header class="section-header"><h2 id="publications-title">Publications</h2></header>
+        <ul class="paper-list">
+        <li class="paper-card with-figure" id="lrm-mechanisms">
+          <figure class="paper-figure">
+            <a href="https://aclanthology.org/2026.acl-long.889/"><img src="./assets/lrm-mechanisms.webp" width="598" height="294" alt="Overview of the survey’s taxonomy of large reasoning model mechanisms" loading="lazy"></a>
+            <figcaption class="figure-credit"><a href="https://aclanthology.org/2026.acl-long.889/">Hu et al., Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+          </figure>
+          <article class="paper-content">
+            <p class="paper-meta">ACL 2026 (Main Conference)</p>
+            <h3 class="paper-title" translate="no"><a href="https://aclanthology.org/2026.acl-long.889/">Towards a Mechanistic Understanding of Large Reasoning Models: A Survey of Training, Inference, and Failures</a></h3>
+            <p class="paper-authors" translate="no">Yi Hu, Jiaqi Gu, <strong>Ruxin Wang</strong>, Zijun Yao, Hao Peng, Xiaobao Wu, Jianhui Chen, Muhan Zhang, Liangming Pan</p>
+            <p class="paper-summary">This survey organizes research on the internal workings of large reasoning models into three areas: training dynamics, reasoning mechanisms, and unintended behaviors. It also identifies open problems in interpretability and evaluation.</p>
+            <div class="paper-links">
+              <a href="https://aclanthology.org/2026.acl-long.889/" aria-label="Paper for Towards a Mechanistic Understanding of Large Reasoning Models: A Survey of Training, Inference, and Failures">Paper</a>
+              <a href="https://aclanthology.org/2026.acl-long.889.pdf" aria-label="PDF for Towards a Mechanistic Understanding of Large Reasoning Models: A Survey of Training, Inference, and Failures">PDF</a>
+              <a href="https://github.com/AheadOFpotato/Awesome-LRM-Mechanisms" aria-label="Resources for Towards a Mechanistic Understanding of Large Reasoning Models: A Survey of Training, Inference, and Failures">Resources</a>
+            </div>
+          </article>
+        </li>
+        <li class="paper-card" id="proxy-agents">
+          <article class="paper-content">
+            <p class="paper-meta">AAAI 2026 (AI for Social Impact)</p>
+            <h3 class="paper-title" translate="no"><a href="https://doi.org/10.1609/aaai.v40i45.41176">When Proxy Agents Disagree, Do Humans Mirror? Manipulating Human Behavior in Moral Dilemmas Through Agents</a></h3>
+            <p class="paper-authors" translate="no">Haotian Deng<sup>*</sup>, Sitian Wang<sup>*</sup>, <strong>Ruxin Wang</strong><sup>*</sup>, Chen Wei, Quanying Liu</p>
+            <p class="paper-summary">This study examines how human decisions in moral dilemmas change when proxy agents present competing views.</p>
+            <div class="paper-links">
+              <a href="https://doi.org/10.1609/aaai.v40i45.41176" aria-label="Paper for When Proxy Agents Disagree, Do Humans Mirror? Manipulating Human Behavior in Moral Dilemmas Through Agents">Paper</a>
+              <a href="https://ojs.aaai.org/index.php/AAAI/article/download/41176/45137" aria-label="PDF for When Proxy Agents Disagree, Do Humans Mirror? Manipulating Human Behavior in Moral Dilemmas Through Agents">PDF</a>
+            </div>
+          </article>
+        </li>
+        <li class="paper-card" id="llm-agents">
+          <article class="paper-content">
+            <p class="paper-meta">International Conference on Machine Intelligence and Nature-Inspired Computing, 2025</p>
+            <h3 class="paper-title" translate="no"><a href="https://doi.org/10.1109/MIND67540.2025.11351781">When LLM Agents Disagree, Do Humans Mirror? Behavioral Comparisons on Moral Dilemmas</a></h3>
+            <p class="paper-authors" translate="no">Haotian Deng<sup>*</sup>, Sitian Wang<sup>*</sup>, <strong>Ruxin Wang</strong><sup>*</sup>, Xuetao Wei, Chen Wei, Quanying Liu</p>
+            <p class="paper-summary">This paper compares human and language-model-agent behavior in moral dilemmas, focusing on how disagreement between agents relates to human choices.</p>
+            <div class="paper-links">
+              <a href="https://doi.org/10.1109/MIND67540.2025.11351781" aria-label="Paper for When LLM Agents Disagree, Do Humans Mirror? Behavioral Comparisons on Moral Dilemmas">Paper</a>
+            </div>
+          </article>
+        </li>
+        </ul>
+        <p class="paper-note"><sup>*</sup> Equal contribution.</p>
+      </section>
+      <section class="content-section" id="education" aria-labelledby="education-title">
+        <header class="section-header"><h2 id="education-title">Education</h2></header>
+        <ul class="timeline">
+          <li class="timeline-row">
+            <div class="timeline-date">Undergraduate</div>
+            <div>
+              <h3><a href="https://www.sustech.edu.cn/en/">Southern University of Science and Technology</a></h3>
+              <p class="timeline-description">Shenzhen, China</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="content-section" id="research" aria-labelledby="research-title">
+        <header class="section-header"><h2 id="research-title">Research Experience</h2></header>
+        <ul class="timeline">
+          <li class="timeline-row">
+            <div class="timeline-date">Dec 2025 – present</div>
+            <div>
+              <h3>Hong Kong Baptist University</h3>
+              <p class="timeline-role">Research Assistant · TMLR Group · Prof. Bo Han</p>
+              <p class="timeline-description">Multi-agent reasoning, agent evaluation, reward design for GRPO, and on-policy distillation.</p>
+            </div>
+          </li>
+          <li class="timeline-row">
+            <div class="timeline-date">Sep 2025 – present</div>
+            <div>
+              <h3>Peking University</h3>
+              <p class="timeline-role">Research Intern · MLNLP Group · Prof. Liangming Pan</p>
+              <p class="timeline-description">Learning and inference mechanisms in large reasoning models, with an emphasis on adaptive and reliable behavior.</p>
+            </div>
+          </li>
+          <li class="timeline-row">
+            <div class="timeline-date">Jun – Sep 2025</div>
+            <div>
+              <h3>Southern University of Science and Technology</h3>
+              <p class="timeline-role">Research Intern · NCCLab · Prof. Quanying Liu</p>
+              <p class="timeline-description">Social simulation with language models, model steering, and analysis of conflict-based decisions with sparse autoencoders.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="content-section" id="awards" aria-labelledby="awards-title">
+        <header class="section-header"><h2 id="awards-title">Awards</h2></header>
+        <ul class="timeline">
+          <li class="timeline-row">
+            <div class="timeline-date">2025</div>
+            <div><h3>Outstanding Student of SUSTech</h3></div>
+          </li>
+          <li class="timeline-row">
+            <div class="timeline-date">Provincial level</div>
+            <div><h3>Gold Award, China International College Students’ Innovation Competition</h3></div>
+          </li>
+        </ul>
+      </section>
     </div>
-    <section aria-labelledby="news-title">
-      <h2 class="section-title" id="news-title">news</h2>
-      <dl class="news">
-        <div><dt><time datetime="2026-07">Jul 2026</time></dt><dd>Our <a href="./publications/index.html#lrm-mechanisms">survey on the mechanisms of large reasoning models</a> appeared at ACL 2026.</dd></div>
-        <div><dt><time datetime="2026">2026</time></dt><dd>Our <a href="./publications/index.html#proxy-agents">work on proxy agents and moral dilemmas</a> appeared at AAAI 2026.</dd></div>
-        <div><dt><time datetime="2025-12">Dec 2025</time></dt><dd>Joined the TMLR Group at Hong Kong Baptist University as a research assistant.</dd></div>
-      </dl>
-    </section>
-    <section aria-labelledby="selected-title">
-      <h2 class="section-title" id="selected-title">selected publications</h2>
-      <ul class="publication-list">
-        <li class="publication" id="lrm-mechanisms">
-          <div class="paper-label">
-            <span class="venue acl" translate="no">ACL</span>
-            <img class="paper-image" src="./assets/lrm-mechanisms.webp" width="598" height="294" alt="Overview of the survey’s taxonomy of large reasoning model mechanisms" loading="lazy">
-            <p class="figure-credit"><a href="https://aclanthology.org/2026.acl-long.889/">Hu et al., Fig. 1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
-          </div>
-          <article>
-            <h3 class="paper-title">Towards a Mechanistic Understanding of Large Reasoning Models: A Survey of Training, Inference, and Failures</h3>
-            <p class="paper-authors" translate="no">Yi Hu, Jiaqi Gu, <span class="self">Ruxin Wang</span>, Zijun Yao, Hao Peng, Xiaobao Wu, Jianhui Chen, Muhan Zhang, Liangming Pan</p>
-            <p class="paper-venue">ACL 2026 (Main Conference)</p>
-            <div class="paper-links">
-              <button type="button" class="paper-button" data-abstract-toggle aria-label="Abstract for Towards a Mechanistic Understanding of Large Reasoning Models: A Survey of Training, Inference, and Failures" aria-expanded="false" aria-controls="lrm-mechanisms-abstract" hidden>Abs</button>
-              <a class="paper-button" href="https://aclanthology.org/2026.acl-long.889/" aria-label="Paper for Towards a Mechanistic Understanding of Large Reasoning Models: A Survey of Training, Inference, and Failures">Paper</a>
-              <a class="paper-button" href="https://aclanthology.org/2026.acl-long.889.pdf" aria-label="PDF for Towards a Mechanistic Understanding of Large Reasoning Models: A Survey of Training, Inference, and Failures">PDF</a>
-              <a class="paper-button" href="https://github.com/AheadOFpotato/Awesome-LRM-Mechanisms" aria-label="Resources for Towards a Mechanistic Understanding of Large Reasoning Models: A Survey of Training, Inference, and Failures">Resources</a>
-            </div>
-            <p class="paper-abstract" id="lrm-mechanisms-abstract" hidden>This survey organizes research on the internal workings of large reasoning models into three areas: training dynamics, reasoning mechanisms, and unintended behaviors. It also identifies open problems in interpretability and evaluation.</p>
-          </article>
-        </li>
-        <li class="publication" id="proxy-agents">
-          <div class="paper-label">
-            <span class="venue aaai" translate="no">AAAI</span>
-          </div>
-          <article>
-            <h3 class="paper-title">When Proxy Agents Disagree, Do Humans Mirror? Manipulating Human Behavior in Moral Dilemmas Through Agents</h3>
-            <p class="paper-authors" translate="no">Haotian Deng<sup>*</sup>, Sitian Wang<sup>*</sup>, <span class="self">Ruxin Wang</span><sup>*</sup>, Chen Wei, Quanying Liu</p>
-            <p class="paper-venue">AAAI 2026 (AI for Social Impact)</p>
-            <div class="paper-links">
-              <button type="button" class="paper-button" data-abstract-toggle aria-label="Abstract for When Proxy Agents Disagree, Do Humans Mirror? Manipulating Human Behavior in Moral Dilemmas Through Agents" aria-expanded="false" aria-controls="proxy-agents-abstract" hidden>Abs</button>
-              <a class="paper-button" href="https://doi.org/10.1609/aaai.v40i45.41176" aria-label="Paper for When Proxy Agents Disagree, Do Humans Mirror? Manipulating Human Behavior in Moral Dilemmas Through Agents">Paper</a>
-              <a class="paper-button" href="https://ojs.aaai.org/index.php/AAAI/article/download/41176/45137" aria-label="PDF for When Proxy Agents Disagree, Do Humans Mirror? Manipulating Human Behavior in Moral Dilemmas Through Agents">PDF</a>
-            </div>
-            <p class="paper-abstract" id="proxy-agents-abstract" hidden>This study examines how human decisions in moral dilemmas change when proxy agents present competing views.</p>
-          </article>
-        </li>
-      </ul>
-      <p class="view-all"><a href="./publications/index.html">All publications</a></p>
-    </section>
-    <nav class="contacts" aria-label="Contact and profiles">
-      <a href="mailto:12311507@mail.sustech.edu.cn">Email</a>
-      <a href="https://github.com/x82073549-design">GitHub</a>
-      <a href="https://ruxin-wang.netlify.app/assets/ruxin-wang-cv.pdf">CV</a>
-    </nav>
   </main>
   <footer class="site-footer">
-    <div class="container">© 2026 <span translate="no">Ruxin Wang</span>. Design inspired by <a href="https://github.com/alshedivat/al-folio">al-folio</a>.</div>
+    <div class="shell">© 2026 <span translate="no">Ruxin Wang</span></div>
   </footer>
 </body>
 </html>

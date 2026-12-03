@@ -12,11 +12,10 @@
 
 ## 更新内容
 
-- 在 `index.html` 更新简介、动态和首页精选论文。
-- 在 `publications/index.html` 更新完整论文列表。精选论文有改动时，同步修改首页条目。
-- 在 `experience/index.html` 更新研究经历。
+- 在 `index.html` 更新首页的简介、论文、教育、研究经历和荣誉。
+- 论文和研究经历有改动时，同步更新 `publications/index.html` 和 `experience/index.html` 的对应条目。
 - 联系方式和简历链接来自[原主页](https://ruxin-wang.netlify.app/)。
 
-版式参考 [Zhijiang Guo 的学术主页](https://cartus.github.io/)和开源 [al-folio](https://github.com/alshedivat/al-folio) 主题。
+版式参考 [Tan Su 的学术主页](https://kyliansu.com/)，配色沿用受 [Zhijiang Guo 的学术主页](https://cartus.github.io/)启发的白底蓝色搭配。
 
 `assets/lrm-mechanisms.webp` 取自 Yi Hu、Jiaqi Gu、Ruxin Wang 等人的 [ACL 2026 论文](https://aclanthology.org/2026.acl-long.889/)图 1，经过裁切和缩放，适用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
